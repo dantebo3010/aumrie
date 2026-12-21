@@ -17,7 +17,7 @@ truth, no repeats.
 | Hardware | Intel Core i9-12950HX laptop CPU, 12 threads given to the server, no GPU offload (`-ngl 0`) |
 | Load | The machine was shared; load average was roughly 25 to 28 during the run, so times are pessimistic and noisy |
 | Run window | 2026-12-21T21:55:00Z to 2026-12-21T22:22:07Z |
-| aumrie | commit `0ab957d` (the `overlay` command is in the same tree) |
+| aumrie | commit `8a107ea` (the `overlay` command is in the same tree) |
 | Images | the three files in [`data/samples/`](../../data/samples/SOURCES.md), 1024 px long side |
 
 Server:
