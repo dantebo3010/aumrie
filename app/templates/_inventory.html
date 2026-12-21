@@ -1,0 +1,15 @@
+<table class="table table-sm">
+  <thead><tr><th>Shelf</th><th>Item</th><th>Qty</th><th>Shelf life (days)</th><th>Est. cost</th><th>Box</th></tr></thead>
+  <tbody>
+  {% for shelf in inventory.shelves %}{% for item in shelf["items"] %}
+    <tr>
+      <td>{{ shelf.name }}</td>
+      <td>{{ item.name }}</td>
+      <td>{{ '%g'|format(item.quantity) }}{% if item.unit %} {{ item.unit }}{% endif %}</td>
+      <td>{% if item.shelf_life_days is defined and item.shelf_life_days is not none %}{{ '%g'|format(item.shelf_life_days) }}{% endif %}</td>
+      <td>{% if item.cost %}{{ '%.2f'|format(item.cost.amount) }} {{ item.cost.currency }}{% endif %}</td>
+      <td>{% if item.bbox %}<code>{{ item.bbox.x0 }},{{ item.bbox.y0 }},{{ item.bbox.x1 }},{{ item.bbox.y1 }}</code>{% endif %}</td>
+    </tr>
+  {% endfor %}{% endfor %}
+  </tbody>
+</table>

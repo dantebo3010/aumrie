@@ -1,0 +1,32 @@
+{% for r in results %}
+<div class="row justify-content-center mt-4 border p-2" id="result-{{ r.id }}">
+  <div class="col-md-4">
+    {% if r.image_url %}<img src="{{ r.image_url }}" class="img-fluid" alt="{{ r.filename or 'upload' }}">{% endif %}
+    <div class="small text-muted mt-1">{{ r.created_at }} &middot; mode {{ r.mode }}{% if r.model %} &middot; {{ r.model }}{% endif %}{% if r.elapsed_s %} &middot; {{ r.elapsed_s }}s{% endif %}</div>
+    {% if r.note %}<div class="small">Note: {{ r.note }}</div>{% endif %}
+  </div>
+  <div class="col-md-6">
+    <span class="badge bg-{{ {'done': 'success', 'invalid': 'warning', 'error': 'danger'}.get(r.status, 'secondary') }}">{{ r.status }}</span>
+    {% if r.status == 'done' and r.snapshot %}
+      {% set s = r.snapshot %}
+      {% if s.kind == 'storage' %}
+        <h6 class="mt-2">{{ s.inventory.location|capitalize }}</h6>
+        {% with inventory=s.inventory %}{% include "_inventory.html" %}{% endwith %}
+      {% else %}
+        <h6 class="mt-2">Dish: {{ s.dish.name }}</h6>
+        <ul class="small">
+          {% if s.dish.shelf_life_days is defined %}<li>Shelf life: {{ '%g'|format(s.dish.shelf_life_days) }} days</li>{% endif %}
+          {% if s.dish.cooking_cost %}<li>Cooking cost: {{ '%.2f'|format(s.dish.cooking_cost.amount) }} {{ s.dish.cooking_cost.currency }}</li>{% endif %}
+          {% if s.dish.ingredients %}<li>Ingredients: {% for i in s.dish.ingredients %}{{ i.name }}{% if i.amount %} ({{ i.amount }}){% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</li>{% endif %}
+        </ul>
+      {% endif %}
+      {% if r.repairs %}<details class="small"><summary>{{ r.repairs|length }} repair(s)</summary><ul>{% for x in r.repairs %}<li>{{ x }}</li>{% endfor %}</ul></details>{% endif %}
+    {% elif r.error %}
+      <div class="small text-danger mt-2">{{ r.error }}</div>
+    {% endif %}
+    {% if r.raw_text %}<details class="small"><summary>Raw model output</summary><pre>{{ r.raw_text }}</pre></details>{% endif %}
+  </div>
+</div>
+{% else %}
+<p class="text-muted mt-4">No uploads yet.</p>
+{% endfor %}

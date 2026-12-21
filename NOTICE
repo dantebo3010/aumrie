@@ -1,0 +1,74 @@
+aumrie
+Copyright 2026 the Darg Labs contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+aumrie is a rebuild of a 2024 prototype: a pose-based take/put slicer built
+on a fork of pyskl, a set of annotation/augmentation/detection notebooks,
+and a small Flask app that read fridge photos with a vision-language model.
+
+-------------------------------------------------------------------------------
+pyskl (OpenMMLab)
+-------------------------------------------------------------------------------
+The 2024 prototype was a fork of pyskl, https://github.com/kennymckormick/pyskl,
+licensed under the Apache License, Version 2.0:
+
+    Copyright (c) OpenMMLab. All rights reserved.
+
+aumrie does not vendor pyskl; it depends on it as an optional extra. The
+following files are derived from pyskl's skeleton demo (via the prototype's
+demo/action_detection.py) and keep the OpenMMLab notice in their headers:
+
+    aumrie/interaction/frames.py
+    aumrie/interaction/tracking.py
+    aumrie/interaction/slicing.py
+    aumrie/interaction/pose.py
+
+-------------------------------------------------------------------------------
+Transformers-Tutorials (PerSAM tutorial)
+-------------------------------------------------------------------------------
+notebooks/SAM_LangSAM_AutoAnnotate.ipynb contains SAM helper functions adapted
+from the PerSAM tutorial notebook in
+https://github.com/NielsRogge/Transformers-Tutorials, under the MIT License:
+
+    Copyright (c) 2021 NielsRogge
+
+    Permission is hereby granted, free of charge, to any person obtaining a
+    copy of this software and associated documentation files (the "Software"),
+    to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense,
+    and/or sell copies of the Software, and to permit persons to whom the
+    Software is furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+    FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+    DEALINGS IN THE SOFTWARE.
+
+-------------------------------------------------------------------------------
+Hugging Face notebooks (diffusers in-painting example)
+-------------------------------------------------------------------------------
+notebooks/Stable_Diffusion_Data_Augmenter.ipynb started from the diffusers
+in-painting example notebook in https://github.com/huggingface/notebooks,
+licensed under the Apache License, Version 2.0.
+
+-------------------------------------------------------------------------------
+Sample images
+-------------------------------------------------------------------------------
+The photos in data/samples/ come from Wikimedia Commons under CC0 1.0 and
+CC BY 2.0. Sources, authors and licences are listed in data/samples/SOURCES.md.
+
+-------------------------------------------------------------------------------
+Models and optional dependencies
+-------------------------------------------------------------------------------
+No model weights are distributed with aumrie. Models are downloaded by the
+user under their own licences; see README.md, "Extras and licences", and
+docs/local-vlm.md. In particular, the optional [detect-yolo] extra installs
+Ultralytics, which is licensed under AGPL-3.0, and the optional [augment]
+extra uses Stable Diffusion weights under the CreativeML OpenRAIL-M licence.

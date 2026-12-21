@@ -1,0 +1,10 @@
+<think>The image shows a fridge door with eggs and juice.</think>
+```json
+{"kind": "storage", "inventory": {"location": "fridge", "shelves": [
+  {"name": "door", "items": [
+    {"name": "eggs", "quantity": 3, "shelf_life_days": 21, "cost": {"amount": 0.9, "currency": "gbp"}, "bbox": [0.58, 0.16, 0.74, 0.21], "confidence": 90},
+    {"name": "milk", "quantity": 0, "bbox": [500, 500, 400, 400]},
+    {"quantity": 2}
+  ]}
+]}}
+```

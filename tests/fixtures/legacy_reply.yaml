@@ -1,0 +1,22 @@
+Here is the inventory you asked for:
+```yaml
+fridge:
+  top_shelf:
+    - item: Yogurt
+      quantity: 6 pots
+      potential_shelflife: 10 days
+      cost: $4.50
+    - item: Cheese
+      shelf_life: 2 weeks
+      cost: 3 USD
+  middle_shelf:
+    - Ham
+    - item: Butter
+      shelf_life: 1 month
+      cost: "£1.80"
+  door:
+    orange juice:
+      quantity: 2
+      shelf_life: 5-7 days
+      cost: 2-3 GBP
+```

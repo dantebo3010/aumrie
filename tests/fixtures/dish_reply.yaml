@@ -1,0 +1,8 @@
+dish: Spaghetti bolognese
+shelf_life: 3 days
+cooking_cost: 6.5 EUR
+ingredients:
+  - spaghetti: 200 g
+  - minced beef
+  - name: tomato
+    quantity: 3

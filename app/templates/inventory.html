@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>aumrie: live inventory</title>
+    <link href="https://cdn.jsdelivr.net/npm/fastbootstrap@2.2.0/dist/css/fastbootstrap.min.css" rel="stylesheet" integrity="sha256-V6lu+OdYNKTKTsVFBuQsyIlDiRWiOmtC8VQ8Lzdm2i4=" crossorigin="anonymous">
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="mt-3">Live inventory</h1>
+      <p class="text-muted">Latest storage snapshot{% if base %} ({{ base.created_at }}){% endif %} plus take/put events since.
+        <a href="/">Back</a></p>
+      {% if warnings %}<div class="alert alert-warning small"><ul class="mb-0">{% for w in warnings %}<li>{{ w }}</li>{% endfor %}</ul></div>{% endif %}
+      {% set inventory = inventory.model_dump(mode='json') %}
+      {% include "_inventory.html" %}
+    </div>
+  </body>
+</html>

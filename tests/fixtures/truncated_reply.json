@@ -1,0 +1,1 @@
+{"kind": "storage", "inventory": {"location": "pantry", "shelves": [{"name": "top shelf", "items": [{"name": "rice", "quantity": 1, "unit": "bag", "shelf_life_days": 365, "cost": {"amount": 2.2, "currency": "GBP"}}, {"name": "pasta", "quantity": 2, "shelf_life_days": 700, "cost": {"amount": 1.1, "curr

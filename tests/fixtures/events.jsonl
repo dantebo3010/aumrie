@@ -1,0 +1,4 @@
+{"action": "take", "item": "Eggs", "quantity": 2, "shelf": "door", "ts": "2026-12-01T08:00:00Z", "source": "vlm", "clip_id": "door-000"}
+{"action": "put", "item": "milk", "quantity": 1, "shelf": "door", "ts": "2026-12-01T08:05:00Z", "source": "combined", "clip_id": "door-001"}
+{"action": "take", "item": "orange juice", "ts": "2026-12-01T09:00:00Z", "source": "pose", "clip_id": "door-002"}
+{"action": "take", "item": "caviar", "ts": "2026-12-01T09:30:00Z", "source": "vlm", "clip_id": "door-003"}

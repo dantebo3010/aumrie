@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets: configuration comes from the environment, never from files in git
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime data (uploads, results, event log) and local working files
+var/
+uploads/
+outputs/
+tmp/
+runs/
+clips/
+*.log
+
+# Models and large media are never committed (record SHA-256 instead)
+*.gguf
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.mp4
+*.mov
+*.avi
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editors
+.idea/
+.vscode/
+*.swp
