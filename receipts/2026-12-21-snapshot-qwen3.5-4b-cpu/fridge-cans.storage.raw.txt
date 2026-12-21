@@ -1,0 +1,40 @@
+{
+  "inventory": {
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "soda can",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {"amount": 0.80, "currency": "GBP"},
+            "bbox": {"x0": 355, "y0": 70, "x1": 665, "y1": 440}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "soda can",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {"amount": 0.80, "currency": "GBP"},
+            "bbox": {"x0": 110, "y0": 320, "x1": 420, "y1": 690}
+          },
+          {
+            "name": "soda can",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {"amount": 0.80, "currency": "GBP"},
+            "bbox": {"x0": 580, "y0": 320, "x1": 890, "y1": 690}
+          }
+        ]
+      }
+    ]
+  }
+}

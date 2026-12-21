@@ -88,13 +88,16 @@ AUMRIE_VLM_BASE_URL=http://127.0.0.1:8095/v1 .venv/bin/flask --app app run
 One receipt, on CPU: Qwen3.5-4B (Q4_K_M) in llama.cpp, 12 threads on a shared
 i9-12950HX laptop CPU, reading the three openly licensed sample photos in
 `data/samples/`. See [`receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/`](receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/).
-It shows the mechanics work: schema-constrained JSON came back valid with no
-repairs, and every item carried a box. It also shows how far there is to go.
-The receipt README lists what the model got wrong. This is a smoke test, not an
-evaluation.
+It shows the mechanics work: all six requests (three photos, auto and storage
+modes) were decoded under the JSON schema, five parsed as they were, one hit the
+token cap and was closed by the repair step, and 61 of 62 item rows carried a
+box. It also shows how far there is to go: auto mode missed the fridge door,
+called the pantry a fridge and read a fridge of cans as a dish, and one read
+looped on "cereal" until it ran out of tokens. This is a smoke test, not an
+evaluation; every quoted number is listed in [`CLAIMS.md`](CLAIMS.md).
 
-Per-image results, wall times, token counts and what the model got wrong are in the
-receipt's own README.
+Per-image results, wall times, token counts and the full list of what the model
+got wrong are in the receipt's own README.
 
 ## Repository map
 
@@ -156,7 +159,8 @@ the docs, with pinned revisions, SHA-256 and licences, are listed in
   fixtures with a fake client.
 - **Deblur is missing.** The 2024 pipeline listed a deblur step, but no
   deblurring code exists (one notebook cell is a commented-out stub that calls an
-  external model). aumrie only *selects* the sharpest crop (Laplacian variance).
+  external model). aumrie only *selects* the sharpest crop (Laplacian variance)
+  ([#18](https://github.com/darg-labs/aumrie/issues/18)).
 - **The detector's training data is not included.** The 2024 YOLO weights and
   the video dataset they were trained on are not in this repository, so the
   YOLO/SSD route needs your own data (the annotators produce it).
@@ -170,9 +174,17 @@ the docs, with pinned revisions, SHA-256 and licences, are listed in
 - **Snapshot quality is unmeasured and visibly imperfect.** See the receipt:
   missed door items, duplicates, a pantry labelled as a fridge, and cans read as
   a "dish" in auto mode. Shelf-life and cost figures are the model's guesses.
-- **CPU latency is high.** A dense fridge photo took about 4.5 minutes on a
-  shared 24-thread laptop CPU with a 4B model. That is fine for a snapshot but
-  not for live use. A smaller model (Qwen3.5-0.8B) is listed but unmeasured.
+- **CPU latency is high.** One snapshot took roughly 3 to 9 minutes (171 to 545 s) on
+  a shared laptop CPU with a 4B model; the slowest was a pantry read that looped
+  until the 2048-token cap. That is tolerable for an occasional snapshot, not for
+  live use. A smaller model (Qwen3.5-0.8B) is listed but unmeasured
+  ([#5](https://github.com/darg-labs/aumrie/issues/5)).
+- **Auto mode is unreliable at choosing storage vs dish and at finding the
+  door.** Storage mode, whose prompt names the door shelves, found the eggs,
+  juice and milk on the door that auto mode missed
+  ([#7](https://github.com/darg-labs/aumrie/issues/7), [#8](https://github.com/darg-labs/aumrie/issues/8)).
+- **Constrained decoding does not stop repetition.** The JSON stays valid, but
+  a model can still loop on one item until the token cap.
 - **The web app has no authentication.** Keep it on localhost (see `SECURITY.md`).
 
 ## Where this is going
@@ -182,11 +194,11 @@ clips recorded with consent, each labelled take / put / none, with the item, and
 measured **on CPU**. The plan:
 
 1. Write the data protocol (consent, licence, what is filmed) and record a first
-   dev split and a sealed test split of door clips.
+   dev split and a sealed test split of door clips ([#1](https://github.com/darg-labs/aumrie/issues/1), [#2](https://github.com/darg-labs/aumrie/issues/2)).
 2. Compare pose-only, VLM-only and combined take/put judgements on the same
-   clips, with confidence intervals and latency per clip on CPU.
+   clips, with confidence intervals and latency per clip on CPU ([#3](https://github.com/darg-labs/aumrie/issues/3), [#4](https://github.com/darg-labs/aumrie/issues/4)).
 3. Benchmark open-vocabulary detectors and small VLMs for item identification on
-   CPU and an edge board.
+   CPU and an edge board ([#5](https://github.com/darg-labs/aumrie/issues/5), [#6](https://github.com/darg-labs/aumrie/issues/6), [#17](https://github.com/darg-labs/aumrie/issues/17)).
 4. Only then put numbers in this README, each with a receipt and a CLAIMS row.
 
 See [`ROADMAP.md`](ROADMAP.md) for the tickets.

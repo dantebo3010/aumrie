@@ -1,0 +1,304 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "yogurt",
+              "quantity": 2.0,
+              "unit": "cup",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 80,
+                "y0": 220,
+                "x1": 120,
+                "y1": 280
+              },
+              "confidence": null
+            },
+            {
+              "name": "yogurt",
+              "quantity": 2.0,
+              "unit": "cup",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 140,
+                "y0": 220,
+                "x1": 180,
+                "y1": 280
+              },
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "block",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 280,
+                "y0": 260,
+                "x1": 320,
+                "y1": 300
+              },
+              "confidence": null
+            },
+            {
+              "name": "bread",
+              "quantity": 1.0,
+              "unit": "loaf",
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 340,
+                "y0": 220,
+                "x1": 400,
+                "y1": 280
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "meat",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 2.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 60,
+                "y0": 380,
+                "x1": 120,
+                "y1": 420
+              },
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "block",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 320,
+                "y0": 380,
+                "x1": 360,
+                "y1": 420
+              },
+              "confidence": null
+            },
+            {
+              "name": "bread",
+              "quantity": 1.0,
+              "unit": "loaf",
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 280,
+                "y0": 380,
+                "x1": 320,
+                "y1": 420
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "soup",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 70,
+                "y0": 540,
+                "x1": 110,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "block",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 280,
+                "y0": 540,
+                "x1": 320,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "yogurt",
+              "quantity": 2.0,
+              "unit": "cup",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 340,
+                "y0": 540,
+                "x1": 380,
+                "y1": 600
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "door",
+          "items": [
+            {
+              "name": "juice",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 490,
+                "y0": 440,
+                "x1": 540,
+                "y1": 820
+              },
+              "confidence": null
+            },
+            {
+              "name": "juice",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 580,
+                "y0": 440,
+                "x1": 630,
+                "y1": 820
+              },
+              "confidence": null
+            },
+            {
+              "name": "juice",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 680,
+                "y0": 500,
+                "x1": 730,
+                "y1": 820
+              },
+              "confidence": null
+            },
+            {
+              "name": "milk",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 21.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 780,
+                "y0": 600,
+                "x1": 820,
+                "y1": 820
+              },
+              "confidence": null
+            },
+            {
+              "name": "eggs",
+              "quantity": 3.0,
+              "unit": "egg",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 580,
+                "y0": 160,
+                "x1": 740,
+                "y1": 220
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 2,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 2.5, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 80, \"y0\": 220, \"x1\": 120, \"y1\": 280}\n          },\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 2,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 2.5, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 140, \"y0\": 220, \"x1\": 180, \"y1\": 280}\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\"amount\": 3.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 280, \"y0\": 260, \"x1\": 320, \"y1\": 300}\n          },\n          {\n            \"name\": \"bread\",\n            \"quantity\": 1,\n            \"unit\": \"loaf\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 340, \"y0\": 220, \"x1\": 400, \"y1\": 280}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"meat\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 2,\n            \"cost\": {\"amount\": 5.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 60, \"y0\": 380, \"x1\": 120, \"y1\": 420}\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\"amount\": 3.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 320, \"y0\": 380, \"x1\": 360, \"y1\": 420}\n          },\n          {\n            \"name\": \"bread\",\n            \"quantity\": 1,\n            \"unit\": \"loaf\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 280, \"y0\": 380, \"x1\": 320, \"y1\": 420}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"soup\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 1.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 70, \"y0\": 540, \"x1\": 110, \"y1\": 600}\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\"amount\": 3.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 280, \"y0\": 540, \"x1\": 320, \"y1\": 600}\n          },\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 2,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 2.5, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 340, \"y0\": 540, \"x1\": 380, \"y1\": 600}\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"juice\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 490, \"y0\": 440, \"x1\": 540, \"y1\": 820}\n          },\n          {\n            \"name\": \"juice\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 580, \"y0\": 440, \"x1\": 630, \"y1\": 820}\n          },\n          {\n            \"name\": \"juice\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 680, \"y0\": 500, \"x1\": 730, \"y1\": 820}\n          },\n          {\n            \"name\": \"milk\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 21,\n            \"cost\": {\"amount\": 1.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 780, \"y0\": 600, \"x1\": 820, \"y1\": 820}\n          },\n          {\n            \"name\": \"eggs\",\n            \"quantity\": 3,\n            \"unit\": \"egg\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 580, \"y0\": 160, \"x1\": 740, \"y1\": 220}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen3.5-4b-q4_k_m",
+  "structured": "json_schema",
+  "elapsed_s": 333.903,
+  "usage": {
+    "completion_tokens": 1645,
+    "prompt_tokens": 998,
+    "total_tokens": 2643,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "mode": "storage",
+  "image": "fridge-open-door.jpg",
+  "created_at": "2026-12-21T22:10:11.224385Z"
+}

@@ -1,0 +1,367 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "bread",
+              "quantity": 2.0,
+              "unit": "loaves",
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 620,
+                "y0": 440,
+                "x1": 735,
+                "y1": 550
+              },
+              "confidence": null
+            },
+            {
+              "name": "bread",
+              "quantity": 1.0,
+              "unit": "loaf",
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 715,
+                "y0": 480,
+                "x1": 745,
+                "y1": 560
+              },
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 3.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 720,
+                "y0": 500,
+                "x1": 820,
+                "y1": 650
+              },
+              "confidence": null
+            },
+            {
+              "name": "Nutella",
+              "quantity": 2.0,
+              "unit": "jars",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 4.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 295,
+                "y0": 520,
+                "x1": 370,
+                "y1": 650
+              },
+              "confidence": 0.9
+            },
+            {
+              "name": "Nutella",
+              "quantity": 1.0,
+              "unit": "jar",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 4.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 560,
+                "y0": 520,
+                "x1": 630,
+                "y1": 650
+              },
+              "confidence": 0.9
+            },
+            {
+              "name": "Pringles",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 365,
+                "y0": 460,
+                "x1": 430,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "crackers",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 430,
+                "y0": 500,
+                "x1": 470,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 470,
+                "y0": 460,
+                "x1": 510,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 510,
+                "y0": 460,
+                "x1": 550,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 550,
+                "y0": 460,
+                "x1": 590,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 590,
+                "y0": 460,
+                "x1": 630,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 630,
+                "y0": 460,
+                "x1": 670,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 670,
+                "y0": 460,
+                "x1": 710,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 710,
+                "y0": 460,
+                "x1": 750,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 750,
+                "y0": 460,
+                "x1": 790,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 790,
+                "y0": 460,
+                "x1": 830,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 830,
+                "y0": 460,
+                "x1": 870,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 870,
+                "y0": 460,
+                "x1": 910,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 910,
+                "y0": 460,
+                "x1": 950,
+                "y1": 600
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"bread\",\n            \"quantity\": 2,\n            \"unit\": \"loaves\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 2.5, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 620, \"y0\": 440, \"x1\": 735, \"y1\": 550}\n          },\n          {\n            \"name\": \"bread\",\n            \"quantity\": 1,\n            \"unit\": \"loaf\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 715, \"y0\": 480, \"x1\": 745, \"y1\": 560}\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 3.5, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 720, \"y0\": 500, \"x1\": 820, \"y1\": 650}\n          },\n          {\n            \"name\": \"Nutella\",\n            \"quantity\": 2,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 4.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 295, \"y0\": 520, \"x1\": 370, \"y1\": 650},\n            \"confidence\": 0.9\n          },\n          {\n            \"name\": \"Nutella\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 4.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 560, \"y0\": 520, \"x1\": 630, \"y1\": 650},\n            \"confidence\": 0.9\n          },\n          {\n            \"name\": \"Pringles\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 365, \"y0\": 460, \"x1\": 430, \"y1\": 600}\n          },\n          {\n            \"name\": \"crackers\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 1.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 430, \"y0\": 500, \"x1\": 470, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 470, \"y0\": 460, \"x1\": 510, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 510, \"y0\": 460, \"x1\": 550, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 550, \"y0\": 460, \"x1\": 590, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 590, \"y0\": 460, \"x1\": 630, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 630, \"y0\": 460, \"x1\": 670, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 670, \"y0\": 460, \"x1\": 710, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 710, \"y0\": 460, \"x1\": 750, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 750, \"y0\": 460, \"x1\": 790, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 790, \"y0\": 460, \"x1\": 830, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 830, \"y0\": 460, \"x1\": 870, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 870, \"y0\": 460, \"x1\": 910, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 2.0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 910, \"y0\": 460, \"x1\": 950, \"y1\": 600}\n          },\n          {\n            \"name\": \"cereal\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 365,\n            \"cost\":",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage"
+  ],
+  "model": "qwen3.5-4b-q4_k_m",
+  "structured": "json_schema",
+  "elapsed_s": 544.627,
+  "usage": {
+    "completion_tokens": 2048,
+    "prompt_tokens": 998,
+    "total_tokens": 3046,
+    "prompt_tokens_details": {
+      "cached_tokens": 37
+    }
+  },
+  "mode": "storage",
+  "image": "pantry-shelf.jpg",
+  "created_at": "2026-12-21T22:19:15.870339Z"
+}

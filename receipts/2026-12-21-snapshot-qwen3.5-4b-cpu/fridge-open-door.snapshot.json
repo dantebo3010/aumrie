@@ -1,0 +1,268 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "Top Shelf (Main Compartment)",
+          "items": [
+            {
+              "name": "yogurt cups",
+              "quantity": 2.0,
+              "unit": null,
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 80,
+                "y0": 220,
+                "x1": 120,
+                "y1": 280
+              },
+              "confidence": null
+            },
+            {
+              "name": "yogurt cups",
+              "quantity": 2.0,
+              "unit": null,
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 140,
+                "y0": 220,
+                "x1": 180,
+                "y1": 280
+              },
+              "confidence": null
+            },
+            {
+              "name": "cheese block",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 280,
+                "y0": 260,
+                "x1": 340,
+                "y1": 300
+              },
+              "confidence": null
+            },
+            {
+              "name": "butter",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 350,
+                "y0": 220,
+                "x1": 420,
+                "y1": 280
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "Middle Shelf (Main Compartment)",
+          "items": [
+            {
+              "name": "meat package",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 50,
+                "y0": 380,
+                "x1": 150,
+                "y1": 420
+              },
+              "confidence": null
+            },
+            {
+              "name": "bread",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 2.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 160,
+                "y0": 380,
+                "x1": 220,
+                "y1": 420
+              },
+              "confidence": null
+            },
+            {
+              "name": "cheese block",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 320,
+                "y0": 380,
+                "x1": 380,
+                "y1": 420
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "Lower Middle Shelf (Main Compartment)",
+          "items": [
+            {
+              "name": "salad container",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 4.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 70,
+                "y0": 520,
+                "x1": 150,
+                "y1": 580
+              },
+              "confidence": null
+            },
+            {
+              "name": "bread",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 2.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 250,
+                "y0": 520,
+                "x1": 320,
+                "y1": 560
+              },
+              "confidence": null
+            },
+            {
+              "name": "yogurt cups",
+              "quantity": 2.0,
+              "unit": null,
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 330,
+                "y0": 540,
+                "x1": 370,
+                "y1": 580
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "Bottom Shelf (Main Compartment)",
+          "items": [
+            {
+              "name": "juice bottle",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 120,
+                "y0": 680,
+                "x1": 200,
+                "y1": 740
+              },
+              "confidence": null
+            },
+            {
+              "name": "juice bottle",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 250,
+                "y0": 680,
+                "x1": 320,
+                "y1": 740
+              },
+              "confidence": null
+            },
+            {
+              "name": "juice bottle",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 330,
+                "y0": 680,
+                "x1": 400,
+                "y1": 740
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"kind\": \"storage\",\n  \"inventory\": {\n    \"shelves\": [\n      {\n        \"name\": \"Top Shelf (Main Compartment)\",\n        \"items\": [\n          {\n            \"name\": \"yogurt cups\",\n            \"quantity\": 2,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 2.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 80, \"y0\": 220, \"x1\": 120, \"y1\": 280}\n          },\n          {\n            \"name\": \"yogurt cups\",\n            \"quantity\": 2,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 2.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 140, \"y0\": 220, \"x1\": 180, \"y1\": 280}\n          },\n          {\n            \"name\": \"cheese block\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 3.00, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 280, \"y0\": 260, \"x1\": 340, \"y1\": 300}\n          },\n          {\n            \"name\": \"butter\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 350, \"y0\": 220, \"x1\": 420, \"y1\": 280}\n          }\n        ]\n      },\n      {\n        \"name\": \"Middle Shelf (Main Compartment)\",\n        \"items\": [\n          {\n            \"name\": \"meat package\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 5.00, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 50, \"y0\": 380, \"x1\": 150, \"y1\": 420}\n          },\n          {\n            \"name\": \"bread\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 2,\n            \"cost\": {\"amount\": 1.20, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 160, \"y0\": 380, \"x1\": 220, \"y1\": 420}\n          },\n          {\n            \"name\": \"cheese block\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 3.00, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 320, \"y0\": 380, \"x1\": 380, \"y1\": 420}\n          }\n        ]\n      },\n      {\n        \"name\": \"Lower Middle Shelf (Main Compartment)\",\n        \"items\": [\n          {\n            \"name\": \"salad container\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 4,\n            \"cost\": {\"amount\": 2.00, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 70, \"y0\": 520, \"x1\": 150, \"y1\": 580}\n          },\n          {\n            \"name\": \"bread\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 2,\n            \"cost\": {\"amount\": 1.20, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 250, \"y0\": 520, \"x1\": 320, \"y1\": 560}\n          },\n          {\n            \"name\": \"yogurt cups\",\n            \"quantity\": 2,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 2.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 330, \"y0\": 540, \"x1\": 370, \"y1\": 580}\n          }\n        ]\n      },\n      {\n        \"name\": \"Bottom Shelf (Main Compartment)\",\n        \"items\": [\n          {\n            \"name\": \"juice bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 120, \"y0\": 680, \"x1\": 200, \"y1\": 740}\n          },\n          {\n            \"name\": \"juice bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 250, \"y0\": 680, \"x1\": 320, \"y1\": 740}\n          },\n          {\n            \"name\": \"juice bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 330, \"y0\": 680, \"x1\": 400, \"y1\": 740}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [],
+  "model": "qwen3.5-4b-q4_k_m",
+  "structured": "json_schema",
+  "elapsed_s": 273.063,
+  "usage": {
+    "completion_tokens": 1376,
+    "prompt_tokens": 1003,
+    "total_tokens": 2379,
+    "prompt_tokens_details": {
+      "cached_tokens": 37
+    }
+  },
+  "mode": "auto",
+  "image": "fridge-open-door.jpg",
+  "created_at": "2026-12-21T21:59:34.232258Z"
+}

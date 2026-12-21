@@ -1,0 +1,14 @@
+{
+  "kind": "dish",
+  "dish": {
+    "name": "Canned Soda",
+    "shelf_life_days": 180,
+    "cooking_cost": null,
+    "ingredients": [
+      {
+        "name": "soda",
+        "amount": null
+      }
+    ]
+  }
+}
