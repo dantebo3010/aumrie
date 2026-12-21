@@ -37,11 +37,10 @@ jobs:
       - uses: astral-sh/setup-uv@v5
         with:
           python-version: ${{ matrix.python-version }}
+      # setup-uv creates and activates .venv for this Python version.
       # Core + light extras only: no mmcv, torch, transformers or ultralytics.
       - name: Install
-        run: |
-          uv venv
-          uv pip install -e ".[app,queue,s3,dev]"
+        run: uv pip install -e ".[app,queue,s3,dev]"
       - name: Check heavy extras are absent
         run: |
           .venv/bin/python - <<'PY'
