@@ -51,3 +51,35 @@ jobs:
           PY
       - name: pytest
         run: .venv/bin/python -m pytest -q
+
+  s3-integration:
+    needs: lint
+    runs-on: ubuntu-latest
+    services:
+      minio:
+        image: quay.io/minio/minio:latest
+        env:
+          # Throwaway credentials for this ephemeral service container only.
+          MINIO_ROOT_USER: aumrie-test
+          MINIO_ROOT_PASSWORD: aumrie-test-secret
+        ports:
+          - 9000:9000
+        options: >-
+          --health-cmd "curl -f http://localhost:9000/minio/health/live"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      AUMRIE_TEST_S3_ENDPOINT: http://localhost:9000
+      AWS_ACCESS_KEY_ID: aumrie-test
+      AWS_SECRET_ACCESS_KEY: aumrie-test-secret
+      AWS_DEFAULT_REGION: us-east-1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: uv pip install -e ".[app,queue,s3,dev]"
+      - name: S3 storage integration tests against MinIO
+        run: .venv/bin/python -m pytest tests/test_storage_s3_integration.py -q
