@@ -18,9 +18,7 @@ import pytest
 
 ENDPOINT = os.environ.get("AUMRIE_TEST_S3_ENDPOINT")
 
-pytestmark = pytest.mark.skipif(
-    not ENDPOINT, reason="AUMRIE_TEST_S3_ENDPOINT is not set"
-)
+pytestmark = pytest.mark.skipif(not ENDPOINT, reason="AUMRIE_TEST_S3_ENDPOINT is not set")
 
 flask = pytest.importorskip("flask")
 boto3 = pytest.importorskip("boto3")
@@ -68,9 +66,7 @@ def make_client(tmp_path, bucket_name, **overrides):
         s3_region=REGION,
         **overrides,
     )
-    app = create_app(
-        cfg, vlm=FakeVLMClient([FAKE_STORAGE_REPLY]), broker=MemoryBroker()
-    )
+    app = create_app(cfg, vlm=FakeVLMClient([FAKE_STORAGE_REPLY]), broker=MemoryBroker())
     return app.test_client()
 
 
