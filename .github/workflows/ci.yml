@@ -57,7 +57,7 @@ jobs:
     runs-on: ubuntu-latest
     services:
       minio:
-        image: quay.io/minio/minio:latest
+        image: minio/minio:latest
         env:
           # Throwaway credentials for this ephemeral service container only.
           MINIO_ROOT_USER: aumrie-test
