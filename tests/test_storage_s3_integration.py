@@ -77,9 +77,7 @@ def make_client(tmp_path, bucket_name, **overrides):
 def upload(client, fixtures):
     payload = (fixtures / "tiny_shelf.jpg").read_bytes()
     data = {"file": (io.BytesIO(payload), "my shelf.jpg")}
-    response = client.post(
-        "/upload", data=data, content_type="multipart/form-data"
-    )
+    response = client.post("/upload", data=data, content_type="multipart/form-data")
     assert response.status_code == 200
     results = client.get("/api/results").get_json()
     assert len(results) == 1 and results[0]["status"] == "done"
@@ -91,16 +89,12 @@ def fetch(url):
         return response.read()
 
 
-def test_s3_upload_presigned_url_and_no_local_copy(
-    tmp_path, fixtures, bucket
-):
+def test_s3_upload_presigned_url_and_no_local_copy(tmp_path, fixtures, bucket):
     client_s3, bucket_name = bucket
     client = make_client(tmp_path, bucket_name, s3_keep_local=False)
     filename, payload = upload(client, fixtures)
 
-    objects = client_s3.list_objects_v2(Bucket=bucket_name).get(
-        "Contents", []
-    )
+    objects = client_s3.list_objects_v2(Bucket=bucket_name).get("Contents", [])
     keys = [obj["Key"] for obj in objects if obj["Key"].endswith(filename)]
     assert len(keys) == 1
     head = client_s3.head_object(Bucket=bucket_name, Key=keys[0])
