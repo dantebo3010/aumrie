@@ -75,12 +75,15 @@ def make_client(tmp_path, bucket_name, **overrides):
 
 
 def upload(client, fixtures):
-    data = {"file": (io.BytesIO((fixtures / "tiny_shelf.jpg").read_bytes()), "my shelf.jpg")}
-    response = client.post("/upload", data=data, content_type="multipart/form-data")
+    payload = (fixtures / "tiny_shelf.jpg").read_bytes()
+    data = {"file": (io.BytesIO(payload), "my shelf.jpg")}
+    response = client.post(
+        "/upload", data=data, content_type="multipart/form-data"
+    )
     assert response.status_code == 200
     results = client.get("/api/results").get_json()
     assert len(results) == 1 and results[0]["status"] == "done"
-    return results[0]["filename"]
+    return results[0]["filename"], payload
 
 
 def fetch(url):
@@ -88,49 +91,50 @@ def fetch(url):
         return response.read()
 
 
-def test_s3_upload_presigned_feed_url_and_no_local_copy(tmp_path, fixtures, bucket):
+def test_s3_upload_presigned_url_and_no_local_copy(
+    tmp_path, fixtures, bucket
+):
     client_s3, bucket_name = bucket
     client = make_client(tmp_path, bucket_name, s3_keep_local=False)
-    filename = upload(client, fixtures)
+    filename, payload = upload(client, fixtures)
 
-    objects = client_s3.list_objects_v2(Bucket=bucket_name).get("Contents", [])
+    objects = client_s3.list_objects_v2(Bucket=bucket_name).get(
+        "Contents", []
+    )
     keys = [obj["Key"] for obj in objects if obj["Key"].endswith(filename)]
     assert len(keys) == 1
     head = client_s3.head_object(Bucket=bucket_name, Key=keys[0])
     assert head["ContentType"] == "image/jpeg"
-    assert head["ContentLength"] == (fixtures / "tiny_shelf.jpg").stat().st_size
+    assert head["ContentLength"] == len(payload)
 
     feed = client.get("/feed").get_data(as_text=True)
-    match = re.search(r'https?://[^"\'<> ]*X-Amz-Signature=[^"\'<> ]*', feed)
+    pattern = r'https?://[^"\'<> ]*X-Amz-Signature=[^"\'<> ]*'
+    match = re.search(pattern, feed)
     assert match, "feed should contain a presigned URL for the upload"
-    assert fetch(html.unescape(match.group(0))) == (
-        fixtures / "tiny_shelf.jpg"
-    ).read_bytes()
+    assert fetch(html.unescape(match.group(0))) == payload
 
     # AUMRIE_S3_KEEP_LOCAL off: no local mirror of the uploaded photo.
     assert not list(tmp_path.rglob(filename))
 
 
-def test_s3_public_base_feed_url_and_keep_local(tmp_path, fixtures, bucket):
-    client_s3, bucket_name = bucket
-    public_base = f"{ENDPOINT}/{bucket_name}"
+def test_s3_public_base_url_and_keep_local(tmp_path, fixtures, bucket):
+    public_base = f"{ENDPOINT}/{bucket[1]}"
     client = make_client(
         tmp_path,
-        bucket_name,
+        bucket[1],
         s3_keep_local=True,
         s3_public_base_url=public_base,
     )
-    filename = upload(client, fixtures)
+    filename, payload = upload(client, fixtures)
 
     feed = client.get("/feed").get_data(as_text=True)
-    match = re.search(rf'{re.escape(public_base)}/[^"\'<> ]*{re.escape(filename)}', feed)
+    pattern = rf'{re.escape(public_base)}/[^"\'<> ]*{re.escape(filename)}'
+    match = re.search(pattern, feed)
     assert match, "feed should contain the public-base URL for the upload"
     assert "X-Amz-Signature" not in match.group(0)
-    assert fetch(html.unescape(match.group(0))) == (
-        fixtures / "tiny_shelf.jpg"
-    ).read_bytes()
+    assert fetch(html.unescape(match.group(0))) == payload
 
     # AUMRIE_S3_KEEP_LOCAL on: the local copy is kept alongside the object.
     local = list(tmp_path.rglob(filename))
     assert len(local) == 1
-    assert local[0].read_bytes() == (fixtures / "tiny_shelf.jpg").read_bytes()
+    assert local[0].read_bytes() == payload
